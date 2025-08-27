@@ -1,0 +1,4 @@
+// Funciones SCSS
+@function rem($px) {
+  @return $px / 16 * 1rem;
+}
